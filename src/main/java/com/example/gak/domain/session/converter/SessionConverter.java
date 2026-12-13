@@ -21,6 +21,7 @@ public class SessionConverter {
 			.sessionId(sessionRoom.getId())
 			.category(sessionRoom.getCategory().getDisplayName())
 			.title(sessionRoom.getTitle())
+			.summary(sessionRoom.getSummary())
 			.hostNickname(sessionRoom.getMember().getNickname())
 			.imageUrl(sessionRoom.getThumbnailImageUrl())
 			.currentParticipants(sessionRoom.getCurrentCount())
