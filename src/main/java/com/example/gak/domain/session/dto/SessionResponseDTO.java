@@ -23,6 +23,7 @@ public class SessionResponseDTO {
 		private Long sessionId;
 		private String category;
 		private String title;
+		private String summary;
 		private String hostNickname;
 		private String status;
 		private int currentParticipants;
